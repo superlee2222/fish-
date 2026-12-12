@@ -1,0 +1,6 @@
+{
+  "name": "AQUA ROOM",
+  "description": "감성적인 2D 픽셀 아트 아쿠아리움 육성 및 수조 꾸미기 힐링 시뮬레이션 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
